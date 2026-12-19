@@ -1,0 +1,32 @@
+Package: argitect
+Type: Package
+Title: Native Command-Line Argument Parsing with Rich Help Messages
+Version: 0.1.0
+Date: 2026-11-24
+Authors@R: person("Zuguang", "Gu", email = "guzuguang@suat-sz.edu.cn", role = c("aut", "cre"),
+                  comment = c('ORCID'="0000-0002-7395-8709"))
+Description: A pure-R command-line argument parser that reimplements the
+    functionality of the Perl module 'Getopt::Long' without any external
+    dependency, and additionally supports positional arguments. It provides
+    rich, customizable help messages, including one-column and two-column 
+    styles, template-based usage text, option grouping, default-value 
+    reporting and sub-option documentation, as well as sub-command dispatch.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.0.0)
+Imports: methods, GlobalOptions (>= 0.1.0), cli, glue
+Suggests: testthat (>= 3.0.0), knitr, rmarkdown, jsonlite, yaml
+VignetteBuilder: knitr
+URL: https://github.com/jokergoo/argitect,
+        https://jokergoo.github.io/argitect/
+BugReports: https://github.com/jokergoo/argitect/issues
+NeedsCompilation: no
+Collate: 'argitect-package.R' '0_global.R' 'opt_utils.R'
+        'SingleArgument-class.R' 'argitect.R' 'print.R'
+        'sub_commands.R'
+Config/roxygen2/version: 8.1.1
+Packaged: 2026-11-25 04:27:11 UTC; guz
+Author: Zuguang Gu [aut, cre] (ORCID: <https://orcid.org/0000-0002-7395-8709>)
+Maintainer: Zuguang Gu <guzuguang@suat-sz.edu.cn>
+Repository: CRAN
+Date/Publication: 2026-12-19 17:20:07 UTC
